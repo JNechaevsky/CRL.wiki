@@ -23,6 +23,9 @@ Welcome to the CRL wiki!
 * **No momentum mode.** As stated in Doom source code: "Not really a cheat, just a debug aid."
 
 ## New cheat codes
+
+Note that typing `ID` always freezes player movement for few moments, so no movement will happens while typing standard Doom codes or adding `ID` prefix to following ones:
+
 * `IDKA` gives all keys only.
 * `KILLEM` kills on monsters on level (reduces their health to `0`).
 * `TNTEM` explodes on monsters on level (turns them into `xdeath` states).
