@@ -36,7 +36,7 @@ Changes to standard Doom codes:
 * `IDDQD` now able to resurrect dead player.
 * `IDFA` and `IDKFA` gives backpack.
 
-# New command line parameters:
+## New command line parameters:
 
 CRL supports all Chocolate Doom parameters. These extra ones may be handy:
 
