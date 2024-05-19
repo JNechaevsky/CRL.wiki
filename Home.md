@@ -46,3 +46,19 @@ CRL supports all Chocolate Doom parameters. These extra ones may be handy:
 * `-console` opens console output window, which also displays game warnings.
 * `-coop_spawns` adds multiplayer monsters and pickups to the single player game.
 * `-shorttics` reduces turning resolution as in demo recording.
+* `-complevel` emulates a specific version of Doom. You can use either number or name:
+
+| Number | Name     | Emulated engine |
+|--------|----------|-----------------|
+| 0      | 0        | Doom v1.2       |
+| 0      | 1.2      | Doom v1.2       |
+| 1      | 1        | Doom v1.666     |
+| 1      | 1.666    | Doom v1.666     |
+| 2      | 1.9      | Doom v1.9       |
+| 2      | doom2    | Doom v1.9       |
+| 3      | 3        | Ultimate Doom   |
+| 3      | ultimate | Ultimate Doom   |
+| 4      | 4        | Final Doom      |
+| 4      | final    | Final Doom      |
+| 4      | plutonia | Final Doom      |
+| 4      | tnt      | Final Doom      |
